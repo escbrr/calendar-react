@@ -1,71 +1,59 @@
-# Getting Started with Create React App
+# Polish Calendar
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React calendar project that displays the months of a selected year, highlights weekends and Polish public holidays, and shows the current date and time. The interface and holiday data are focused on Poland.
 
-## Available Scripts
+> **Project status:** This is a learning project and is still a work in progress. The calendar year currently starts at 2024, and some UI content and date handling may need refinement. It is not presented as a production-ready calendar.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Displays all 12 months in a year
+- Navigate to the previous or next year
+- Highlights weekends
+- Loads Polish public holidays using `date-holidays`
+- Shows today's date and a live clock
+- Built with reusable React components
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- React 18
+- JavaScript (ES6+)
+- CSS
+- [`date-holidays`](https://www.npmjs.com/package/date-holidays)
+- Create React App
 
-### `npm test`
+## Getting started
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Requirements: Node.js and npm.
 
-### `npm run build`
+```bash
+# Clone the repository
+git clone https://github.com/escobarrro/Kalendarz.git
+cd Kalendarz
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Install dependencies
+npm install
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Start the development server
+npm start
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### `npm run eject`
+## Available scripts
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm start     # Start the development server
+npm test      # Run tests
+npm run build # Build the app for production
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Project structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+The interface is split into React components for the calendar header, month grids, and current-date information. Calendar day data is generated in the main calendar component, while Polish holiday dates are provided by `date-holidays`.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Possible next steps
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# Kalendarz
+- Use the current year by default instead of a fixed year
+- Add automated tests for month layouts, leap years, and holiday highlighting
+- Improve accessibility and responsive layout
+- Refine date and time formatting and make the display language configurable
